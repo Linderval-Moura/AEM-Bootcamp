@@ -1,0 +1,7 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/dam/bootcamp-lindervalmatias",
+        "create path (nt:unstructured) /content/dam/bootcamp-lindervalmatias/jcr:content",
+        "set properties on /content/dam/bootcamp-lindervalmatias/jcr:content\n  set cq:conf{String} to /conf/bootcamp-lindervalmatias\n  set jcr:title{String} to \"Bootcamp - Linderval Matias\"\nend"
+    ]
+}

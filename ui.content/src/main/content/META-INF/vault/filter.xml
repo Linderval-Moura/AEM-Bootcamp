@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/bootcamp-lindervalmatias" mode="merge"/>
+    <filter root="/content/bootcamp-lindervalmatias" mode="merge"/>
+    <filter root="/content/dam/bootcamp-lindervalmatias" mode="merge">
+        <exclude pattern="/content/dam/bootcamp-lindervalmatias(/.*)?"/>
+        <include pattern="/content/dam/bootcamp-lindervalmatias/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/bootcamp-lindervalmatias/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/bootcamp-lindervalmatias" mode="merge"/>
+</workspaceFilter>
